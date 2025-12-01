@@ -1,0 +1,438 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Motor Molecular: Sistema Motor-Cargo: Referencia de la clase AsymmetricRatchet</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Motor Molecular: Sistema Motor-Cargo<span id="projectnumber">&#160;v1.0</span>
+   </div>
+   <div id="projectbrief">Simulación de transporte molecular tipo kinesina con ratchet asimétrico</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('classAsymmetricRatchet.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Métodos públicos</a> &#124;
+<a href="#pri-attribs">Atributos privados</a> &#124;
+<a href="#pri-static-attribs">Atributos estáticos privados</a> &#124;
+<a href="classAsymmetricRatchet-members.html">Lista de todos los miembros</a>  </div>
+  <div class="headertitle"><div class="title">Referencia de la clase AsymmetricRatchet</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Potencial Ratchet Asimétrico (Diente de Sierra)  
+ <a href="classAsymmetricRatchet.html#details">Más...</a></p>
+
+<p><code>#include &lt;<a class="el" href="Potential_8h_source.html">Potential.h</a>&gt;</code></p>
+<div class="dynheader">
+Diagrama de herencia de AsymmetricRatchet</div>
+<div class="dyncontent">
+<div class="center"><img src="classAsymmetricRatchet__inherit__graph.png" border="0" usemap="#aAsymmetricRatchet_inherit__map" alt="Inheritance graph"/></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">leyenda</a>]</span></center></div>
+<div class="dynheader">
+Diagrama de colaboración de AsymmetricRatchet:</div>
+<div class="dyncontent">
+<div class="center"><img src="classAsymmetricRatchet__coll__graph.png" border="0" usemap="#aAsymmetricRatchet_coll__map" alt="Collaboration graph"/></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">leyenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Métodos públicos</h2></td></tr>
+<tr class="memitem:a458a7fea04d843a94377fc0ae9869a8c" id="r_a458a7fea04d843a94377fc0ae9869a8c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAsymmetricRatchet.html#a458a7fea04d843a94377fc0ae9869a8c">AsymmetricRatchet</a> (double amplitude1, double amplitude2, double period, double phase)</td></tr>
+<tr class="memdesc:a458a7fea04d843a94377fc0ae9869a8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor del Ratchet Asimétrico.  <br /></td></tr>
+<tr class="separator:a458a7fea04d843a94377fc0ae9869a8c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c1f3a46175b2a4167be79417526a104" id="r_a0c1f3a46175b2a4167be79417526a104"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAsymmetricRatchet.html#a0c1f3a46175b2a4167be79417526a104">evaluate</a> (double x) const override</td></tr>
+<tr class="memdesc:a0c1f3a46175b2a4167be79417526a104"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calcula el valor del potencial en x.  <br /></td></tr>
+<tr class="separator:a0c1f3a46175b2a4167be79417526a104"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a40d5203e955b1cc6c45265f067883405" id="r_a40d5203e955b1cc6c45265f067883405"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAsymmetricRatchet.html#a40d5203e955b1cc6c45265f067883405">force</a> (double x) const override</td></tr>
+<tr class="memdesc:a40d5203e955b1cc6c45265f067883405"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calcula la fuerza F = -dU/dx.  <br /></td></tr>
+<tr class="separator:a40d5203e955b1cc6c45265f067883405"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58d04b156b96827f09165c2ee431638a" id="r_a58d04b156b96827f09165c2ee431638a"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAsymmetricRatchet.html#a58d04b156b96827f09165c2ee431638a">getPeriod</a> () const</td></tr>
+<tr class="separator:a58d04b156b96827f09165c2ee431638a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classPotential"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classPotential')"><img src="closed.png" alt="-"/>&#160;Métodos públicos heredados de <a class="el" href="classPotential.html">Potential</a></td></tr>
+<tr class="memitem:a388a3a7f31f0f26212ff2278854895a4 inherit pub_methods_classPotential" id="r_a388a3a7f31f0f26212ff2278854895a4"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classPotential.html#a388a3a7f31f0f26212ff2278854895a4">~Potential</a> ()</td></tr>
+<tr class="separator:a388a3a7f31f0f26212ff2278854895a4 inherit pub_methods_classPotential"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atributos privados</h2></td></tr>
+<tr class="memitem:a1d8d13e4f320813863cc6fe60edabe2d" id="r_a1d8d13e4f320813863cc6fe60edabe2d"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAsymmetricRatchet.html#a1d8d13e4f320813863cc6fe60edabe2d">A</a></td></tr>
+<tr class="separator:a1d8d13e4f320813863cc6fe60edabe2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac618f9fc8ed8078b35c66d1c374fb7b5" id="r_ac618f9fc8ed8078b35c66d1c374fb7b5"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAsymmetricRatchet.html#ac618f9fc8ed8078b35c66d1c374fb7b5">B</a></td></tr>
+<tr class="separator:ac618f9fc8ed8078b35c66d1c374fb7b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f776882fa281be81a5a1655167bbe8a" id="r_a2f776882fa281be81a5a1655167bbe8a"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAsymmetricRatchet.html#a2f776882fa281be81a5a1655167bbe8a">L</a></td></tr>
+<tr class="separator:a2f776882fa281be81a5a1655167bbe8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7ed3d626721f17c5e0148767c4720c17" id="r_a7ed3d626721f17c5e0148767c4720c17"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAsymmetricRatchet.html#a7ed3d626721f17c5e0148767c4720c17">phi</a></td></tr>
+<tr class="separator:a7ed3d626721f17c5e0148767c4720c17"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Atributos estáticos privados</h2></td></tr>
+<tr class="memitem:a33b637f01445eef090bb94ce6b491928" id="r_a33b637f01445eef090bb94ce6b491928"><td class="memItemLeft" align="right" valign="top">static constexpr double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classAsymmetricRatchet.html#a33b637f01445eef090bb94ce6b491928">TWO_PI</a> = 6.283185307179586</td></tr>
+<tr class="separator:a33b637f01445eef090bb94ce6b491928"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Potencial Ratchet Asimétrico (Diente de Sierra) </p>
+<p>U(x) = A * sin(2πx/L) + B * sin(4πx/L + φ)</p>
+<p>La asimetría se controla mediante B/A y la fase φ </p>
+</div><h2 class="groupheader">Documentación de constructores y destructores</h2>
+<a id="a458a7fea04d843a94377fc0ae9869a8c" name="a458a7fea04d843a94377fc0ae9869a8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a458a7fea04d843a94377fc0ae9869a8c">&#9670;&#160;</a></span>AsymmetricRatchet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">AsymmetricRatchet::AsymmetricRatchet </td>
+          <td>(</td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>amplitude1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>amplitude2</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>period</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>phase</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Constructor del Ratchet Asimétrico. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">amplitude1</td><td>Amplitud A del primer armónico </td></tr>
+    <tr><td class="paramname">amplitude2</td><td>Amplitud B del segundo armónico </td></tr>
+    <tr><td class="paramname">period</td><td>Período espacial L </td></tr>
+    <tr><td class="paramname">phase</td><td>Fase φ del segundo armónico </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">Documentación de funciones miembro</h2>
+<a id="a0c1f3a46175b2a4167be79417526a104" name="a0c1f3a46175b2a4167be79417526a104"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c1f3a46175b2a4167be79417526a104">&#9670;&#160;</a></span>evaluate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double AsymmetricRatchet::evaluate </td>
+          <td>(</td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>x</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calcula el valor del potencial en x. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>Posición </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>U(x) </dd></dl>
+
+<p>Implementa <a class="el" href="classPotential.html#ac9a4111945c862b33b3c9ccef3a24416">Potential</a>.</p>
+
+</div>
+</div>
+<a id="a40d5203e955b1cc6c45265f067883405" name="a40d5203e955b1cc6c45265f067883405"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40d5203e955b1cc6c45265f067883405">&#9670;&#160;</a></span>force()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double AsymmetricRatchet::force </td>
+          <td>(</td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>x</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calcula la fuerza F = -dU/dx. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>Posición </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>-dU/dx </dd></dl>
+
+<p>Implementa <a class="el" href="classPotential.html#a668117b9c77f058178166f4f2339b82e">Potential</a>.</p>
+
+</div>
+</div>
+<a id="a58d04b156b96827f09165c2ee431638a" name="a58d04b156b96827f09165c2ee431638a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58d04b156b96827f09165c2ee431638a">&#9670;&#160;</a></span>getPeriod()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double AsymmetricRatchet::getPeriod </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">Documentación de datos miembro</h2>
+<a id="a1d8d13e4f320813863cc6fe60edabe2d" name="a1d8d13e4f320813863cc6fe60edabe2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d8d13e4f320813863cc6fe60edabe2d">&#9670;&#160;</a></span>A</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double AsymmetricRatchet::A</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac618f9fc8ed8078b35c66d1c374fb7b5" name="ac618f9fc8ed8078b35c66d1c374fb7b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac618f9fc8ed8078b35c66d1c374fb7b5">&#9670;&#160;</a></span>B</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double AsymmetricRatchet::B</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2f776882fa281be81a5a1655167bbe8a" name="a2f776882fa281be81a5a1655167bbe8a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f776882fa281be81a5a1655167bbe8a">&#9670;&#160;</a></span>L</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double AsymmetricRatchet::L</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7ed3d626721f17c5e0148767c4720c17" name="a7ed3d626721f17c5e0148767c4720c17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ed3d626721f17c5e0148767c4720c17">&#9670;&#160;</a></span>phi</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double AsymmetricRatchet::phi</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a33b637f01445eef090bb94ce6b491928" name="a33b637f01445eef090bb94ce6b491928"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33b637f01445eef090bb94ce6b491928">&#9670;&#160;</a></span>TWO_PI</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr double AsymmetricRatchet::TWO_PI = 6.283185307179586</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>La documentación de esta clase está generada de los siguientes archivos:<ul>
+<li>include/<a class="el" href="Potential_8h_source.html">Potential.h</a></li>
+<li>src/<a class="el" href="Potential_8cpp.html">Potential.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="classAsymmetricRatchet.html">AsymmetricRatchet</a></li>
+    <li class="footer">Generado el Lunes, 1 de diciembre de 2025 17:07:45 para Motor Molecular: Sistema Motor-Cargo por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

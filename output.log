@@ -1,0 +1,64 @@
+=== Motor Molecular: Balance Óptimo para Transporte ===
+Objetivo: Transporte tipo escalera (ratchet browniano)
+
+=== Parámetros del Sistema ===
+
+Dinámica:
+  Masa motor: m = 1
+  Fricción: γ = 1
+  Ratio γ/m = 1 (régimen intermedio)
+  Damping ratio: ζ = 0.0707107 (underdamped)
+
+Potencial Asimétrico:
+  A = 2, B = 0.8 (B/A = 0.4)
+  Período espacial: L = 1
+  V'_max ≈ 22.6195
+  Asimetría: FUERTE ✓
+
+Flashing Ratchet:
+  Período: T = 1 s
+  Duty cycle: 50% ON
+  Frecuencia: ω = 6.28319 rad/s
+
+Predicción de Transporte:
+  Barrera energética: ΔV ~ 2.8
+  Energía térmica efectiva: kT_eff ~ γ*v_typical²
+  Escape esperado: SÍ (V'/γ = 22.6195 > 5)
+
+=== Iniciando Simulación ===
+Buscando patrón de escalera en trayectorias...
+
+Archivo de salida abierto: results/motor_cargo_trajectory.dat
+Iniciando simulación...
+Tiempo total: 50 s
+Paso de tiempo: 0.001 s
+Pasos totales: 50000
+Progreso: 10%
+Progreso: 20%
+Progreso: 30%
+Progreso: 40%
+Progreso: 50%
+Progreso: 60%
+Progreso: 70%
+Progreso: 80%
+Progreso: 90%
+Progreso: 100%
+Simulación completada.
+Archivo de salida cerrado.
+
+=== Resultados Finales ===
+
+Posiciones finales:
+  Motor: x_m = -1.80821 u.l.
+  Cargo: x_c = -1.79 u.l.
+
+Transporte:
+  Desplazamiento neto: Δx = -1.74 u.l.
+  Períodos avanzados: n = -1
+  Velocidad promedio: v = -0.0348 u.l./u.t.
+
+=== Diagnóstico ===
+✗ TRANSPORTE INVERSO: Revisa asimetría del potencial
+
+Visualizar: python3 scripts/plot_results.py
+

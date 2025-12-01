@@ -1,0 +1,177 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Motor Molecular: Sistema Motor-Cargo: Archivo de código fuente include/Simulator.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Motor Molecular: Sistema Motor-Cargo<span id="projectnumber">&#160;v1.0</span>
+   </div>
+   <div id="projectbrief">Simulación de transporte molecular tipo kinesina con ratchet asimétrico</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('Simulator_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Simulator.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="Simulator_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef SIMULATOR_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define SIMULATOR_H</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="MotorCargoSystem_8h.html">MotorCargoSystem.h</a>&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="Integrator_8h.html">Integrator.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;fstream&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="foldopen" id="foldopen00012" data-start="{" data-end="};">
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="classSimulator.html">   12</a></span><span class="keyword">class </span><a class="code hl_class" href="classSimulator.html">Simulator</a> {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="classSimulator.html#af5309212d55ec4d1bb4fe9c537333762">   14</a></span>    <a class="code hl_class" href="classMotorCargoSystem.html">MotorCargoSystem</a>* <a class="code hl_variable" href="classSimulator.html#af5309212d55ec4d1bb4fe9c537333762">system</a>;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="classSimulator.html#a48011c8fbd03238390757ad4ca39a163">   15</a></span>    <a class="code hl_class" href="classVelocityVerlet.html">VelocityVerlet</a>* <a class="code hl_variable" href="classSimulator.html#a48011c8fbd03238390757ad4ca39a163">integrator</a>;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="classSimulator.html#a3ab818895995c23218ef4180ba4d2c8c">   17</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="classSimulator.html#a3ab818895995c23218ef4180ba4d2c8c">currentTime</a>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="classSimulator.html#ab12fea3385c81bd1dd3e02585f3d5591">   18</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classSimulator.html#ab12fea3385c81bd1dd3e02585f3d5591">stepCount</a>;</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classSimulator.html#af8a3d14ec91db57746febe03746d8505">   20</a></span>    std::ofstream <a class="code hl_variable" href="classSimulator.html#af8a3d14ec91db57746febe03746d8505">outputFile</a>;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <a class="code hl_class" href="classSimulator.html">Simulator</a>(<a class="code hl_class" href="classMotorCargoSystem.html">MotorCargoSystem</a>* sys, <a class="code hl_class" href="classVelocityVerlet.html">VelocityVerlet</a>* integ);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <a class="code hl_function" href="classSimulator.html#a0f49aa04f42060a785adf77346b9de9f">~Simulator</a>();</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classSimulator.html#aca3c1dc31675fbf1b035a136fcf8d4ec">openOutputFile</a>(<span class="keyword">const</span> std::string&amp; filename);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classSimulator.html#a7f1a362d538f2a210d08a065703a7c7b">writeHeader</a>();</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classSimulator.html#ae966073b15accbb2ef873e01ed4c5939">writeState</a>();</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classSimulator.html#a478da07f3d9a4c9d26be72cd758f1fd4">run</a>(<span class="keywordtype">double</span> totalTime, <span class="keywordtype">int</span> outputInterval = 1);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classSimulator.html#ae22cbaf07118e3f6545de852a6efff09">closeOutputFile</a>();</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="comment">// Getters</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="classSimulator.html#a9c054b57d662934ca46ccc669522c0d7">   64</a></span>    <span class="keywordtype">double</span> <a class="code hl_function" href="classSimulator.html#a9c054b57d662934ca46ccc669522c0d7">getCurrentTime</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classSimulator.html#a3ab818895995c23218ef4180ba4d2c8c">currentTime</a>; }</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="classSimulator.html#a50e81638f452ab07024856812bcd6481">   65</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classSimulator.html#a50e81638f452ab07024856812bcd6481">getStepCount</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classSimulator.html#ab12fea3385c81bd1dd3e02585f3d5591">stepCount</a>; }</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>};</div>
+</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="preprocessor">#endif </span><span class="comment">// SIMULATOR_H</span></div>
+<div class="ttc" id="aIntegrator_8h_html"><div class="ttname"><a href="Integrator_8h.html">Integrator.h</a></div></div>
+<div class="ttc" id="aMotorCargoSystem_8h_html"><div class="ttname"><a href="MotorCargoSystem_8h.html">MotorCargoSystem.h</a></div></div>
+<div class="ttc" id="aclassMotorCargoSystem_html"><div class="ttname"><a href="classMotorCargoSystem.html">MotorCargoSystem</a></div><div class="ttdef"><b>Definition</b> MotorCargoSystem.h:7</div></div>
+<div class="ttc" id="aclassSimulator_html"><div class="ttname"><a href="classSimulator.html">Simulator</a></div><div class="ttdoc">Controlador de la simulación del sistema motor-cargo.</div><div class="ttdef"><b>Definition</b> Simulator.h:12</div></div>
+<div class="ttc" id="aclassSimulator_html_a0f49aa04f42060a785adf77346b9de9f"><div class="ttname"><a href="classSimulator.html#a0f49aa04f42060a785adf77346b9de9f">Simulator::~Simulator</a></div><div class="ttdeci">~Simulator()</div><div class="ttdoc">Destructor.</div><div class="ttdef"><b>Definition</b> Simulator.cpp:10</div></div>
+<div class="ttc" id="aclassSimulator_html_a3ab818895995c23218ef4180ba4d2c8c"><div class="ttname"><a href="classSimulator.html#a3ab818895995c23218ef4180ba4d2c8c">Simulator::currentTime</a></div><div class="ttdeci">double currentTime</div><div class="ttdef"><b>Definition</b> Simulator.h:17</div></div>
+<div class="ttc" id="aclassSimulator_html_a478da07f3d9a4c9d26be72cd758f1fd4"><div class="ttname"><a href="classSimulator.html#a478da07f3d9a4c9d26be72cd758f1fd4">Simulator::run</a></div><div class="ttdeci">void run(double totalTime, int outputInterval=1)</div><div class="ttdoc">Ejecuta la simulación.</div><div class="ttdef"><b>Definition</b> Simulator.cpp:55</div></div>
+<div class="ttc" id="aclassSimulator_html_a48011c8fbd03238390757ad4ca39a163"><div class="ttname"><a href="classSimulator.html#a48011c8fbd03238390757ad4ca39a163">Simulator::integrator</a></div><div class="ttdeci">VelocityVerlet * integrator</div><div class="ttdef"><b>Definition</b> Simulator.h:15</div></div>
+<div class="ttc" id="aclassSimulator_html_a50e81638f452ab07024856812bcd6481"><div class="ttname"><a href="classSimulator.html#a50e81638f452ab07024856812bcd6481">Simulator::getStepCount</a></div><div class="ttdeci">int getStepCount() const</div><div class="ttdef"><b>Definition</b> Simulator.h:65</div></div>
+<div class="ttc" id="aclassSimulator_html_a7f1a362d538f2a210d08a065703a7c7b"><div class="ttname"><a href="classSimulator.html#a7f1a362d538f2a210d08a065703a7c7b">Simulator::writeHeader</a></div><div class="ttdeci">void writeHeader()</div><div class="ttdoc">Escribe encabezado del archivo.</div><div class="ttdef"><b>Definition</b> Simulator.cpp:25</div></div>
+<div class="ttc" id="aclassSimulator_html_a9c054b57d662934ca46ccc669522c0d7"><div class="ttname"><a href="classSimulator.html#a9c054b57d662934ca46ccc669522c0d7">Simulator::getCurrentTime</a></div><div class="ttdeci">double getCurrentTime() const</div><div class="ttdef"><b>Definition</b> Simulator.h:64</div></div>
+<div class="ttc" id="aclassSimulator_html_ab12fea3385c81bd1dd3e02585f3d5591"><div class="ttname"><a href="classSimulator.html#ab12fea3385c81bd1dd3e02585f3d5591">Simulator::stepCount</a></div><div class="ttdeci">int stepCount</div><div class="ttdef"><b>Definition</b> Simulator.h:18</div></div>
+<div class="ttc" id="aclassSimulator_html_aca3c1dc31675fbf1b035a136fcf8d4ec"><div class="ttname"><a href="classSimulator.html#aca3c1dc31675fbf1b035a136fcf8d4ec">Simulator::openOutputFile</a></div><div class="ttdeci">void openOutputFile(const std::string &amp;filename)</div><div class="ttdoc">Inicializa archivo de salida.</div><div class="ttdef"><b>Definition</b> Simulator.cpp:16</div></div>
+<div class="ttc" id="aclassSimulator_html_ae22cbaf07118e3f6545de852a6efff09"><div class="ttname"><a href="classSimulator.html#ae22cbaf07118e3f6545de852a6efff09">Simulator::closeOutputFile</a></div><div class="ttdeci">void closeOutputFile()</div><div class="ttdoc">Cierra archivo de salida.</div><div class="ttdef"><b>Definition</b> Simulator.cpp:98</div></div>
+<div class="ttc" id="aclassSimulator_html_ae966073b15accbb2ef873e01ed4c5939"><div class="ttname"><a href="classSimulator.html#ae966073b15accbb2ef873e01ed4c5939">Simulator::writeState</a></div><div class="ttdeci">void writeState()</div><div class="ttdoc">Escribe estado actual del sistema.</div><div class="ttdef"><b>Definition</b> Simulator.cpp:31</div></div>
+<div class="ttc" id="aclassSimulator_html_af5309212d55ec4d1bb4fe9c537333762"><div class="ttname"><a href="classSimulator.html#af5309212d55ec4d1bb4fe9c537333762">Simulator::system</a></div><div class="ttdeci">MotorCargoSystem * system</div><div class="ttdef"><b>Definition</b> Simulator.h:14</div></div>
+<div class="ttc" id="aclassSimulator_html_af8a3d14ec91db57746febe03746d8505"><div class="ttname"><a href="classSimulator.html#af8a3d14ec91db57746febe03746d8505">Simulator::outputFile</a></div><div class="ttdeci">std::ofstream outputFile</div><div class="ttdef"><b>Definition</b> Simulator.h:20</div></div>
+<div class="ttc" id="aclassVelocityVerlet_html"><div class="ttname"><a href="classVelocityVerlet.html">VelocityVerlet</a></div><div class="ttdoc">Integrador Velocity-Verlet para dinámica molecular.</div><div class="ttdef"><b>Definition</b> Integrator.h:16</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="Simulator_8h.html">Simulator.h</a></li>
+    <li class="footer">Generado el Lunes, 1 de diciembre de 2025 17:07:45 para Motor Molecular: Sistema Motor-Cargo por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

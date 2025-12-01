@@ -1,0 +1,30 @@
+=== Simulación Motor-Cargo con Ratchet Asimétrico ===
+
+Configurando sistema...
+Potencial ratchet creado
+Sistema motor-cargo inicializado
+Integrador Velocity-Verlet configurado (dt=0.001)
+Simulador creado
+
+--- Iniciando simulación ---
+Archivo de salida abierto: results/motor_cargo_trajectory.dat
+Iniciando simulación...
+Tiempo total: 10 s
+Paso de tiempo: 0.001 s
+Pasos totales: 10000
+Progreso: 10%
+Progreso: 20%
+Progreso: 30%
+Progreso: 40%
+Progreso: 50%
+Progreso: 60%
+Progreso: 70%
+Progreso: 80%
+Progreso: 90%
+Progreso: 100%
+Simulación completada.
+Archivo de salida cerrado.
+
+=== Simulación completada ===
+Pasos ejecutados: 10000
+Tiempo final: 10 s
