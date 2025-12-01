@@ -1,0 +1,15 @@
+# Archivos de Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Imágenes generadas (Opcional: si quieres subirlas quita esta línea)
+*.png
+*.jpg
+*.svg
+
+# Datos temporales
+*.csv
+*.tmp
+.DS_Store
